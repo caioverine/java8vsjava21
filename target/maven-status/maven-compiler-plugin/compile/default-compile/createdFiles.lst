@@ -1,0 +1,10 @@
+com/caiovincius/controller/ComparativoController.class
+com/caiovincius/model/Quadrado.class
+com/caiovincius/Java8VsJava21Application.class
+com/caiovincius/model/Circulo.class
+com/caiovincius/model/Forma.class
+com/caiovincius/model/Retangulo.class
+com/caiovincius/model/Usuario.class
+com/caiovincius/dto/ApiResponse.class
+com/caiovincius/service/VirtualThreadService.class
+com/caiovincius/service/PatternMatchingService.class
